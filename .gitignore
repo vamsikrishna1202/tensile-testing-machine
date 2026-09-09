@@ -1,0 +1,8 @@
+# Original media and source reports remain outside the repository.
+*.mp4
+*.mov
+*.pdf
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
