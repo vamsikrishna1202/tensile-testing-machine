@@ -1,7 +1,11 @@
-# Original media and source reports remain outside the repository.
+# Original video media remains outside the repository.
 *.mp4
 *.mov
+
+# Keep only the two small, project-specific reference PDFs in version control.
 *.pdf
+!docs/reference/kinematic-calculations.pdf
+!docs/reference/physical-dimensions.pdf
 
 # Local operating-system files
 .DS_Store

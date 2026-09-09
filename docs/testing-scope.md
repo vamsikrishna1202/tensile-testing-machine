@@ -5,6 +5,8 @@
 - Completed tensile-test fixture shown in the supplied build photographs.
 - CAD assembly identifying the motor, lead screw, guide rail, grips, load cell, moving mount, and specimen location.
 - System block diagram showing Arduino control, A4988 motor drive, NEMA 17 actuation, and HX711 load-cell acquisition.
+- Original Arduino linear-stage motion sketch and its pin-level control record.
+- Original kinematic calculation notes and hand-drawn physical-dimension record.
 - Short final setup video, represented by selected stills rather than storing the original video in Git.
 
 ## Claims intentionally not made
@@ -18,6 +20,10 @@ The supplied material does not establish the following values, so they are not c
 - Stress-strain curve results
 - Repeatability or correlation with a calibrated universal testing machine
 - Cyclic fatigue-test capability or fatigue-life results
+
+## Firmware boundary
+
+The included sketch is not a closed-loop tensile-test data-acquisition program. It does not read the load cell, log a test, enforce end-of-travel limits, or establish a safe loading protocol. It should be reviewed and tested without a specimen before it is used to move the stage.
 
 ## Recommended next validation steps
 
