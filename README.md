@@ -4,6 +4,10 @@ A compact Arduino-controlled tensile-test rig designed for material-test demonst
 
 ![Completed tensile-testing machine](docs/images/01-machine-overview.jpg)
 
+## Video demonstration
+
+**[Watch the testing-machine demonstration on YouTube](https://youtu.be/oAjZGFUIM40)**
+
 ## Overview
 
 This machine applies a controlled tensile load to a specimen held between a fixed grip and a moving grip. A lead screw driven by a NEMA 17 stepper motor moves the carriage, while an in-line load cell measures the applied force. The project architecture uses an Arduino microcontroller, an A4988 motor driver, and an HX711 load-cell amplifier.
